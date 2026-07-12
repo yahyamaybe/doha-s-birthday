@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>For Doha (my favorite person fr fr)</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Sacramento&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =====================================================
+     AMBIENT LAYER — tiny floating hearts & sparkles
+     Persists behind/above everything, forever
+====================================================== -->
+<div class="ambient-layer" id="ambientLayer" aria-hidden="true"></div>
+
+<!-- =====================================================
+     INTRO OVERLAY — landing + envelope + letter
+     Sits on top of the scrapbook until opened, then
+     slides up and out of the way for good.
+====================================================== -->
+<div class="intro-overlay" id="introOverlay">
+
+  <!-- ---------- LANDING SCREEN ---------- -->
+  <section class="landing-screen" id="landingScreen">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the envelope">
+      <div class="envelope-shadow"></div>
+      <div class="envelope-back"></div>
+      <div class="envelope-letter-peek"></div>
+      <div class="envelope-flap"></div>
+      <div class="envelope-front-left"></div>
+      <div class="envelope-front-right"></div>
+      <div class="envelope-seal">
+        <svg viewBox="0 0 24 24" class="seal-heart">
+          <path d="M12 21s-7.5-4.8-10.2-9.4C.2 8.7 1.4 5 5 4.2c2.1-.5 4 .5 5 2.3 1-1.8 2.9-2.8 5-2.3 3.6.8 4.8 4.5 3.2 7.4C19.5 16.2 12 21 12 21z"/>
+        </svg>
+      </div>
+    </div>
+    <p class="landing-caption">For Doha.</p>
+  </section>
+
+  <!-- ---------- LETTER SCREEN ---------- -->
+  <section class="letter-screen" id="letterScreen">
+    <div class="letter-paper" id="letterPaper">
+      <div class="washi washi--top-left"></div>
+      <div class="washi washi--top-right"></div>
+      <p class="letter-text" id="letterText"></p>
+      <span class="letter-cursor" id="letterCursor">|</span>
+    </div>
+  </section>
+
+</div><!-- /intro-overlay -->
+
+
+<!-- =====================================================
+     SCRAPBOOK — one long continuous scroll
+====================================================== -->
+<main class="scrapbook" id="scrapbook">
+
+  <!-- Photo 1 — Polaroid -->
+  <figure class="frame frame--polaroid" data-index="0">
+    <div class="washi washi--single"></div>
+    <div class="frame-photo-wrap">
+      <img src="assets/images/doha1.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <figcaption class="frame-caption">this girl is literally my safe place, n9dar ngoliha everything abt me o hania.</figcaption>
+  </figure>
+
+  <!-- Photo 2 — Ribbon frame -->
+  <figure class="frame frame--ribbon" data-index="1">
+    <div class="ribbon-bow">
+      <svg viewBox="0 0 60 40"><path d="M30 20 C20 0,0 0,4 12 C7 22,20 22,30 20 C40 22,53 22,56 12 C60 0,40 0,30 20 Z"/></svg>
+    </div>
+    <div class="frame-photo-wrap">
+      <img src="assets/images/doha2.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <figcaption class="frame-caption">look how cute she is, o she is very educated ayyy.</figcaption>
+  </figure>
+
+  <!-- Photo 3 — Heart frame -->
+  <figure class="frame frame--heart" data-index="2">
+    <div class="frame-photo-wrap frame-photo-wrap--heart">
+      <img src="assets/images/doha3.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <svg class="mini-sparkle mini-sparkle--a" viewBox="0 0 20 20"><path d="M10 0c.6 4.7 1.3 6.4 6 10-4.7 1.6-5.4 3.3-6 8-.6-4.7-1.3-6.4-6-8 4.7-1.6 5.4-3.3 6-10z"/></svg>
+    <figcaption class="frame-caption">mymknsh chhal kanb9a nd7ek when i talk to her, she the funniest.</figcaption>
+  </figure>
+
+  <!-- Photo 4 — Notebook frame -->
+  <figure class="frame frame--notebook" data-index="3">
+    <div class="notebook-spiral" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="frame-photo-wrap">
+      <img src="assets/images/doha4.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <figcaption class="frame-caption">ki3jebni ntna9esh meaaha bzafff, 7it dima kanstafed chi haja jdida.</figcaption>
+  </figure>
+
+  <!-- Photo 5 — Stitched frame -->
+  <figure class="frame frame--stitched" data-index="4">
+    <div class="frame-photo-wrap">
+      <img src="assets/images/doha5.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <figcaption class="frame-caption">i wish i was close to her so i can hug her whenever she is overwhelmed.</figcaption>
+  </figure>
+
+  <!-- Photo 6 — Tape frame -->
+  <figure class="frame frame--tape" data-index="5">
+    <div class="washi washi--corner-tl"></div>
+    <div class="washi washi--corner-tr"></div>
+    <div class="washi washi--corner-bl"></div>
+    <div class="washi washi--corner-br"></div>
+    <div class="frame-photo-wrap">
+      <img src="assets/images/doha6.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <figcaption class="frame-caption">shofo shofo einiha chhal zwininnn.</figcaption>
+  </figure>
+
+  <!-- Photo 7 — Kawaii scallop frame -->
+  <figure class="frame frame--kawaii" data-index="6">
+    <div class="frame-photo-wrap frame-photo-wrap--scallop">
+      <img src="assets/images/doha7.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <div class="tiny-strawberry" aria-hidden="true">
+      <svg viewBox="0 0 24 24">
+        <path class="berry-leaf" d="M12 6c-1.5-2-4-2.6-6-1.4 1 .4 2 1 2.7 1.9-2.4.1-4.4 1.6-4.7 2.9 1.6-.6 3.1-.5 4.1.1-2 .7-3.3 2.3-3 3.6 1.3-1 2.7-1.4 3.9-1.1-1.3 1-2 2.6-1.5 3.8 1-1.2 2.2-1.9 3.5-1.9 1.3 0 2.5.7 3.5 1.9.5-1.2-.2-2.8-1.5-3.8 1.2-.3 2.6.1 3.9 1.1.3-1.3-1-2.9-3-3.6 1-.6 2.5-.7 4.1-.1-.3-1.3-2.3-2.8-4.7-2.9.7-.9 1.7-1.5 2.7-1.9-2-1.2-4.5-.6-6 1.4z"/>
+        <path class="berry-body" d="M12 9c3.3 0 6 2.8 6 6.2C18 19 14.8 22 12 22s-6-3-6-6.8C6 11.8 8.7 9 12 9z"/>
+      </svg>
+    </div>
+    <figcaption class="frame-caption">t9adat lia lhdra 9dam had zin sf, im speechless.</figcaption>
+  </figure>
+
+  <!-- Photo 8 — Bow frame -->
+  <figure class="frame frame--bow" data-index="7">
+    <div class="corner-bow">
+      <svg viewBox="0 0 60 40"><path d="M30 20 C20 0,0 0,4 12 C7 22,20 22,30 20 C40 22,53 22,56 12 C60 0,40 0,30 20 Z"/></svg>
+    </div>
+    <div class="frame-photo-wrap">
+      <img src="assets/images/doha8.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <figcaption class="frame-caption">ahhh the biggest proof that she never judged me hia whenever i act freaky she match my freak hshhshshsh.</figcaption>
+  </figure>
+
+  <!-- Photo 9 — Torn paper frame -->
+  <figure class="frame frame--torn" data-index="8">
+    <div class="frame-photo-wrap">
+      <img src="assets/images/doha9.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <figcaption class="frame-caption">ylh ghadir 19 wlkn she is mature enough to handle any problems bl 39al.</figcaption>
+  </figure>
+
+  <!-- Photo 10 — Sparkle corner frame -->
+  <figure class="frame frame--sparkle" data-index="9">
+    <svg class="mini-sparkle mini-sparkle--corner1" viewBox="0 0 20 20"><path d="M10 0c.6 4.7 1.3 6.4 6 10-4.7 1.6-5.4 3.3-6 8-.6-4.7-1.3-6.4-6-8 4.7-1.6 5.4-3.3 6-10z"/></svg>
+    <svg class="mini-sparkle mini-sparkle--corner2" viewBox="0 0 20 20"><path d="M10 0c.6 4.7 1.3 6.4 6 10-4.7 1.6-5.4 3.3-6 8-.6-4.7-1.3-6.4-6-8 4.7-1.6 5.4-3.3 6-10z"/></svg>
+    <div class="frame-photo-wrap">
+      <img src="assets/images/doha10.jpg" alt="Doha" class="frame-photo" loading="lazy">
+    </div>
+    <figcaption class="frame-caption">mymknsh chhal katkota w endha wahd l unique personality mymknshhhh aaaa.</figcaption>
+  </figure>
+
+  <!-- =====================================================
+       FINALE — the birthday card
+  ====================================================== -->
+  <section class="finale" id="finale">
+    <svg class="divider-heart divider-heart--finale" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.8-10.2-9.4C.2 8.7 1.4 5 5 4.2c2.1-.5 4 .5 5 2.3 1-1.8 2.9-2.8 5-2.3 3.6.8 4.8 4.5 3.2 7.4C19.5 16.2 12 21 12 21z"/></svg>
+    <p class="finale-message">
+      Happy Birthday, Doha.<br>
+      Whenever u feel down,<br>
+      let's cry together.
+    </p>
+    <p class="finale-signature">From ktikit dylk hh</p>
+  </section>
+
+</main>
+
+
+<!-- =====================================================
+     FULLSCREEN PHOTO VIEWER
+====================================================== -->
+<div class="viewer" id="viewer" aria-hidden="true">
+  <div class="viewer-backdrop" id="viewerBackdrop"></div>
+  <button class="viewer-close" id="viewerClose" aria-label="Close photo">
+    <svg viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19"/></svg>
+  </button>
+  <button class="viewer-arrow viewer-arrow--left" id="viewerPrev" aria-label="Previous photo">
+    <svg viewBox="0 0 24 24"><path d="M15 4L7 12L15 20"/></svg>
+  </button>
+  <div class="viewer-stage" id="viewerStage">
+    <img src="" alt="Doha" class="viewer-photo" id="viewerPhoto">
+  </div>
+  <button class="viewer-arrow viewer-arrow--right" id="viewerNext" aria-label="Next photo">
+    <svg viewBox="0 0 24 24"><path d="M9 4L17 12L9 20"/></svg>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
